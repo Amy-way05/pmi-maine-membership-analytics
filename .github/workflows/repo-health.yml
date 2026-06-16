@@ -1,0 +1,19 @@
+name: Repository Health
+
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+
+jobs:
+  doctor:
+    name: Run repository health check
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Run doctor
+        run: make doctor
