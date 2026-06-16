@@ -29,6 +29,12 @@ __pycache__/
 .venv/
 venv/
 
+# R / RStudio
+.RData
+.Rhistory
+.Rproj.user/
+.Ruserdata
+
 # Archives
 *.zip
 *.tar.gz

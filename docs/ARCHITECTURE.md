@@ -1,39 +1,30 @@
 # Architecture
 
-This document captures the shape of the project as it grows. Keep it practical: future contributors should be able to read this and understand how the system is organized, where important decisions live, and how to make changes without guessing.
+This repository is organized as a compact analytics portfolio project. The goal is reproducibility, public-safe sharing, and business-facing storytelling.
 
 ## System Overview
 
-This repository currently contains the project foundation. As implementation begins, describe:
+```text
+data/          Anonymized CSV samples used by the public analysis
+src/           R analysis workflow
+outputs/       Exported charts used in the README and presentation
+presentation/  Final PowerPoint deliverable
+docs/          Summary, methodology, and roadmap
+scripts/       Repo health check and anonymization utility
+```
 
-- Primary application or package boundaries.
-- Runtime dependencies.
-- Data flow.
-- External services.
-- Deployment model.
-- Security-sensitive areas.
+## Data Flow
+
+1. Source exports are anonymized with `scripts/anonymize_data.py`.
+2. Public-safe CSVs are written to `data/`.
+3. `src/pmi_maine_analysis.R` cleans, joins, summarizes, and visualizes the data.
+4. Chart outputs are exported to `outputs/`.
+5. The README and presentation use those outputs for stakeholder-facing storytelling.
 
 ## Design Principles
 
-- **Clarity first:** code and docs should make the next change easier.
-- **Small surfaces:** expose only what the project can support well.
-- **Fast feedback:** automate checks that humans should not have to remember.
-- **Documented decisions:** record meaningful tradeoffs before they become folklore.
-
-## Decision Log
-
-Use this format for important technical decisions:
-
-```text
-Date: YYYY-MM-DD
-Decision: What changed?
-Context: Why was this needed?
-Tradeoffs: What did we accept or reject?
-Status: Proposed | Accepted | Replaced
-```
-
-## Open Questions
-
-- What is the primary product or package this repository will ship?
-- Who is the target user?
-- What does an excellent first release include?
+- Keep raw member-level exports out of the public repository.
+- Make the published analysis reproducible from the repo root.
+- Use readable file names that communicate business meaning.
+- Separate source data, code, outputs, and presentation artifacts.
+- Treat documentation as part of the deliverable.

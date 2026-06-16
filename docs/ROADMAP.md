@@ -4,24 +4,23 @@ The roadmap keeps ambition visible and practical.
 
 ## Now
 
-- Define the project concept and audience.
-- Replace placeholders with real project identity.
-- Add initial implementation.
-- Add screenshots, demos, or example output.
+- Publish the public-safe GitHub repository.
+- Confirm README visuals render correctly on GitHub.
+- Add the GitHub link to LinkedIn Projects.
+- Keep the raw exports private.
 
 ## Next
 
-- Establish automated tests.
-- Publish first tagged release.
-- Add installation or deployment instructions.
-- Document common workflows.
+- Add an executive insight section with 3-5 quantified findings.
+- Add a short Loom/video walkthrough or GIF preview.
+- Add optional R Markdown or Quarto report output.
+- Add package version tracking with `renv`.
 
 ## Later
 
-- Add project website or documentation site.
-- Create release notes automation.
-- Add advanced quality gates.
-- Invite contributors or collaborators.
+- Create a small dashboard version.
+- Add scenario recommendations for chapter leadership.
+- Build a one-page case study for portfolio use.
 
 ## Success Criteria
 
@@ -30,5 +29,5 @@ The repository is working when a new visitor can answer these questions in under
 - What is this?
 - Why should I care?
 - How do I run it?
-- How do I contribute?
-- Is it maintained with care?
+- What insights did it produce?
+- Was the data handled responsibly?

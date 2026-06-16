@@ -1,0 +1,187 @@
+,order_number,member_id,company,type,late,attended,price,total_fee,paid,net_due,credit_card,check,cash,paid_other,order_date,meeting_name
+1,1,member_0169,company_0127,Member,No,Yes,50,50,Paid by cc,0,50,0,0,0,4/23/2024 16:33,WORKSHOP: Great Meetings Build Great Teams: A Guide for Project Leaders and Agilists
+2,2,member_0473,NA,Guest,No,Yes,0,0,No charge,0,0,0,0,0,4/22/2024 10:45,"April Book Club FREE Event: Applying Artificial Intelligence to Project Management"" by Paul Boudreau"""
+3,3,NA,company_0185,Guest,No,Yes,0,0,No charge,0,0,0,0,0,4/23/2024 8:38,"April Book Club FREE Event: Applying Artificial Intelligence to Project Management"" by Paul Boudreau"""
+4,7,member_0293,company_0032,Member,No,Yes,0,0,No charge,0,0,0,0,0,4/23/2024 19:50,"April Book Club FREE Event: Applying Artificial Intelligence to Project Management"" by Paul Boudreau"""
+5,8,member_0293,company_0032,Member,No,Yes,50,50,Paid by cc,0,50,0,0,0,4/23/2024 20:04,WORKSHOP: Great Meetings Build Great Teams: A Guide for Project Leaders and Agilists
+6,10,member_0285,company_0029,Member,No,Yes,0,0,No charge,0,0,0,0,0,4/24/2024 14:49,"April Book Club FREE Event: Applying Artificial Intelligence to Project Management"" by Paul Boudreau"""
+7,11,member_0293,company_0032,Member,No,Yes,5,5,Paid by cc,0,5,0,0,0,4/30/2024 21:07,PMI Maine & Mölnlycke Manufacturing US - Site Visit & Networking Event
+8,12,member_0489,company_0327,Member,No,Yes,5,5,Paid by cc,0,5,0,0,0,5/2/2024 7:17,PMI Maine & Mölnlycke Manufacturing US - Site Visit & Networking Event
+9,13,member_0165,company_0044,Member,No,Yes,5,5,Paid by cc,0,5,0,0,0,5/2/2024 11:33,PMI Maine & Mölnlycke Manufacturing US - Site Visit & Networking Event
+10,15,member_0442,company_0296,Member,No,Yes,5,20,Paid by cc,0,20,0,0,0,5/3/2024 9:27,PMI Maine & Mölnlycke Manufacturing US - Site Visit & Networking Event
+11,15,NA,company_0368,Guest,No,Yes,15,20,Paid by cc,0,20,0,0,0,5/3/2024 9:27,PMI Maine & Mölnlycke Manufacturing US - Site Visit & Networking Event
+12,16,member_0226,company_0163,Member,No,Yes,5,5,Paid by cc,0,5,0,0,0,5/7/2024 8:53,PMI Maine & Mölnlycke Manufacturing US - Site Visit & Networking Event
+13,17,member_0434,company_0289,Member,No,Yes,5,5,Paid by cc,0,5,0,0,0,5/7/2024 11:03,PMI Maine & Mölnlycke Manufacturing US - Site Visit & Networking Event
+14,18,member_0134,company_0101,Member,No,Yes,5,5,Paid by cc,0,5,0,0,0,5/7/2024 11:35,PMI Maine & Mölnlycke Manufacturing US - Site Visit & Networking Event
+15,19,member_0001,company_0001,Member,No,Yes,5,5,Paid by cc,0,5,0,0,0,5/7/2024 14:31,PMI Maine & Mölnlycke Manufacturing US - Site Visit & Networking Event
+16,21,member_0189,company_0008,Member,No,Yes,5,5,Paid by cc,0,5,0,0,0,5/9/2024 8:07,PMI Maine & Mölnlycke Manufacturing US - Site Visit & Networking Event
+17,22,member_0205,company_0148,Member,No,Yes,5,5,Paid by cc,0,5,0,0,0,5/9/2024 11:40,PMI Maine & Mölnlycke Manufacturing US - Site Visit & Networking Event
+18,23,member_0370,company_0252,Member,No,Yes,5,5,Paid by cc,0,5,0,0,0,5/10/2024 13:31,PMI Maine & Mölnlycke Manufacturing US - Site Visit & Networking Event
+19,24,member_0374,company_0254,Member,No,Yes,5,5,Paid by cc,0,5,0,0,0,5/14/2024 14:19,PMI Maine & Mölnlycke Manufacturing US - Site Visit & Networking Event
+20,25,member_0169,company_0127,Member,No,Yes,5,5,Paid by cc,0,5,0,0,0,5/14/2024 17:00,PMI Maine & Mölnlycke Manufacturing US - Site Visit & Networking Event
+21,26,member_0003,company_0003,Member,No,Yes,5,5,Paid by cc,0,5,0,0,0,5/15/2024 19:59,PMI Maine & Mölnlycke Manufacturing US - Site Visit & Networking Event
+22,27,member_0428,company_0284,Member,No,Yes,5,5,Paid by cc,0,5,0,0,0,5/16/2024 9:28,PMI Maine & Mölnlycke Manufacturing US - Site Visit & Networking Event
+23,28,member_0018,company_0369,Member,No,Yes,5,5,Paid by cc,0,5,0,0,0,5/17/2024 11:49,PMI Maine & Mölnlycke Manufacturing US - Site Visit & Networking Event
+24,29,member_0190,company_0137,Member,No,Yes,5,5,Paid by cc,0,5,0,0,0,5/17/2024 12:35,PMI Maine & Mölnlycke Manufacturing US - Site Visit & Networking Event
+25,30,member_0438,company_0292,Member,No,Yes,5,5,Paid by cc,0,5,0,0,0,5/17/2024 13:07,PMI Maine & Mölnlycke Manufacturing US - Site Visit & Networking Event
+26,31,member_0527,company_0009,Member,No,Yes,5,5,Paid by cc,0,5,0,0,0,5/17/2024 13:58,PMI Maine & Mölnlycke Manufacturing US - Site Visit & Networking Event
+27,32,member_0489,company_0327,Member,No,No,5,5,Paid by cc,0,5,0,0,0,5/22/2024 7:53,June 2024 PMI Maine Event – IDEXX at The Roux Institute
+28,33,member_0442,company_0296,Member,No,Yes,0,0,No charge,0,0,0,0,0,5/25/2024 7:43,"PMI Maine Summer Book Club - Come Up for Air"" by Nick Sonnenberg."""
+29,34,member_0169,company_0127,Member,No,Yes,5,5,Paid by cc,0,5,0,0,0,5/29/2024 9:41,June 2024 PMI Maine Event – IDEXX at The Roux Institute
+30,35,NA,company_0127,Guest,No,Yes,15,15,Mixed or other,0,0,0,0,15,5/30/2024 12:43,June 2024 PMI Maine Event – IDEXX at The Roux Institute
+31,36,member_0172,company_0081,Member,No,Yes,5,5,Mixed or other,0,0,0,0,5,5/30/2024 14:22,June 2024 PMI Maine Event – IDEXX at The Roux Institute
+32,37,member_0034,N/A,Member,No,Yes,5,5,Paid by cc,0,5,0,0,0,6/3/2024 9:01,June 2024 PMI Maine Event – IDEXX at The Roux Institute
+33,39,member_0165,company_0044,Member,No,Yes,0,0,No charge,0,0,0,0,0,6/3/2024 9:36,"PMI Maine Summer Book Club - Come Up for Air"" by Nick Sonnenberg."""
+34,40,NA,company_0268,Guest,No,Yes,15,15,Paid by cc,0,15,0,0,0,6/3/2024 10:00,June 2024 PMI Maine Event – IDEXX at The Roux Institute
+35,41,member_0232,company_0168,Member,No,No,5,5,Paid by cc,0,5,0,0,0,6/3/2024 10:49,June 2024 PMI Maine Event – IDEXX at The Roux Institute
+36,42,NA,company_0370,Guest,No,No,15,15,Paid by cc,0,15,0,0,0,6/3/2024 14:32,September 2024 Event - Caterpillar Prototype Battery Electric 793 Large Mining Truck Project; PMI Project of the Year Award
+37,43,member_0293,company_0032,Member,No,Yes,5,5,Paid by cc,0,5,0,0,0,6/4/2024 5:44,June 2024 PMI Maine Event – IDEXX at The Roux Institute
+38,44,member_0205,company_0148,Member,No,No,5,5,Paid by cc,0,5,0,0,0,6/4/2024 7:15,June 2024 PMI Maine Event – IDEXX at The Roux Institute
+39,45,member_0237,company_0172,Member,No,No,5,5,Paid by cc,0,5,0,0,0,6/4/2024 10:39,June 2024 PMI Maine Event – IDEXX at The Roux Institute
+40,46,member_0435,company_0205,Member,No,No,5,5,Paid by cc,0,5,0,0,0,6/4/2024 10:43,June 2024 PMI Maine Event – IDEXX at The Roux Institute
+41,49,member_0317,company_0219,Member,No,Yes,5,5,Paid by cc,0,5,0,0,0,6/4/2024 11:46,June 2024 PMI Maine Event – IDEXX at The Roux Institute
+42,50,member_0308,company_0127,Member,No,No,5,5,Paid by cc,0,5,0,0,0,6/4/2024 13:47,June 2024 PMI Maine Event – IDEXX at The Roux Institute
+43,52,member_0403,company_0273,Member,No,No,5,5,Paid by cc,0,5,0,0,0,6/5/2024 7:50,June 2024 PMI Maine Event – IDEXX at The Roux Institute
+44,53,member_0165,company_0044,Member,No,No,5,5,Paid by cc,0,5,0,0,0,6/6/2024 8:45,June 2024 PMI Maine Event – IDEXX at The Roux Institute
+45,54,member_0370,company_0252,Member,No,Yes,5,5,Paid by cc,0,5,0,0,0,6/6/2024 11:10,June 2024 PMI Maine Event – IDEXX at The Roux Institute
+46,56,member_0368,company_0127,Member,No,No,5,5,Paid by cc,0,5,0,0,0,6/6/2024 11:49,June 2024 PMI Maine Event – IDEXX at The Roux Institute
+47,57,member_0527,company_0009,Member,No,Yes,5,5,Paid by cc,0,5,0,0,0,6/6/2024 17:36,June 2024 PMI Maine Event – IDEXX at The Roux Institute
+48,58,member_0267,company_0192,Member,No,No,5,5,Paid by cc,0,5,0,0,0,6/7/2024 9:48,June 2024 PMI Maine Event – IDEXX at The Roux Institute
+49,59,member_0473,company_0319,Member,No,Yes,5,5,Paid by cc,0,5,0,0,0,6/10/2024 6:45,June 2024 PMI Maine Event – IDEXX at The Roux Institute
+50,60,member_0473,company_0319,Member,No,Yes,0,0,No charge,0,0,0,0,0,6/10/2024 6:59,"PMI Maine Summer Book Club - Come Up for Air"" by Nick Sonnenberg."""
+51,61,member_0051,company_0043,Member,No,No,5,5,Paid by cc,0,5,0,0,0,6/10/2024 15:47,June 2024 PMI Maine Event – IDEXX at The Roux Institute
+52,62,NA,NA,Guest,No,No,15,15,Paid by cc,0,15,0,0,0,6/10/2024 15:59,June 2024 PMI Maine Event – IDEXX at The Roux Institute
+53,64,member_0484,company_0044,Member,No,No,5,5,Paid by cc,0,5,0,0,0,6/11/2024 8:01,June 2024 PMI Maine Event – IDEXX at The Roux Institute
+54,65,NA,company_0371,Guest,No,Yes,15,15,Paid by cc,0,15,0,0,0,6/11/2024 8:03,June 2024 PMI Maine Event – IDEXX at The Roux Institute
+55,66,NA,company_0127,Guest,No,Yes,15,15,Mixed or other,0,0,0,0,15,6/11/2024 8:33,June 2024 PMI Maine Event – IDEXX at The Roux Institute
+56,67,member_0286,company_0127,Member,No,Yes,5,5,Mixed or other,0,0,0,0,5,6/11/2024 8:36,June 2024 PMI Maine Event – IDEXX at The Roux Institute
+57,68,NA,company_0127,Guest,No,No,15,15,Mixed or other,0,0,0,0,15,6/11/2024 8:37,June 2024 PMI Maine Event – IDEXX at The Roux Institute
+58,69,NA,company_0127,Guest,No,Yes,15,15,Mixed or other,0,0,0,0,15,6/11/2024 8:38,June 2024 PMI Maine Event – IDEXX at The Roux Institute
+59,70,NA,NA,Guest,No,Yes,15,15,Paid by cc,0,15,0,0,0,6/11/2024 9:50,June 2024 PMI Maine Event – IDEXX at The Roux Institute
+60,71,NA,company_0127,Guest,No,Yes,15,15,Mixed or other,0,0,0,0,15,6/11/2024 10:48,June 2024 PMI Maine Event – IDEXX at The Roux Institute
+61,72,NA,company_0372,Guest,No,No,15,15,Mixed or other,0,0,0,0,15,6/11/2024 13:46,June 2024 PMI Maine Event – IDEXX at The Roux Institute
+62,73,NA,company_0373,Guest,No,Yes,15,15,Mixed or other,0,0,0,0,15,6/11/2024 16:29,June 2024 PMI Maine Event – IDEXX at The Roux Institute
+63,74,NA,NA,Guest,No,No,15,15,Mixed or other,0,0,0,0,15,6/11/2024 16:33,June 2024 PMI Maine Event – IDEXX at The Roux Institute
+64,75,NA,NA,Guest,No,No,15,15,Mixed or other,0,0,0,0,15,6/11/2024 16:41,June 2024 PMI Maine Event – IDEXX at The Roux Institute
+65,76,NA,company_0374,Guest,No,No,15,15,Mixed or other,0,0,0,0,15,6/11/2024 16:44,June 2024 PMI Maine Event – IDEXX at The Roux Institute
+66,77,NA,NA,Guest,No,Yes,15,15,Mixed or other,0,0,0,0,15,6/11/2024 16:56,June 2024 PMI Maine Event – IDEXX at The Roux Institute
+67,78,NA,NA,Guest,No,No,15,15,Mixed or other,0,0,0,0,15,6/11/2024 17:02,June 2024 PMI Maine Event – IDEXX at The Roux Institute
+68,79,member_0551,NA,Guest,No,No,15,15,Mixed or other,0,0,0,0,15,6/11/2024 17:33,June 2024 PMI Maine Event – IDEXX at The Roux Institute
+69,80,NA,NA,Guest,No,No,15,15,Mixed or other,0,0,0,0,15,6/11/2024 18:09,June 2024 PMI Maine Event – IDEXX at The Roux Institute
+70,81,NA,company_0211,Guest,No,Yes,15,15,Mixed or other,0,0,0,0,15,6/11/2024 18:30,June 2024 PMI Maine Event – IDEXX at The Roux Institute
+71,82,NA,NA,Guest,No,Yes,15,15,Mixed or other,0,0,0,0,15,6/11/2024 7:43,June 2024 PMI Maine Event – IDEXX at The Roux Institute
+72,83,NA,NA,Guest,No,Yes,15,15,Mixed or other,0,0,0,0,15,6/11/2024 19:01,June 2024 PMI Maine Event – IDEXX at The Roux Institute
+73,84,NA,company_0211,Guest,No,No,15,15,Mixed or other,0,0,0,0,15,6/11/2024 20:08,June 2024 PMI Maine Event – IDEXX at The Roux Institute
+74,85,NA,company_0375,Guest,No,Yes,15,15,Mixed or other,0,0,0,0,15,6/12/2024 6:48,June 2024 PMI Maine Event – IDEXX at The Roux Institute
+75,86,NA,company_0127,Guest,No,No,15,15,Mixed or other,0,0,0,0,15,6/12/2024 7:13,June 2024 PMI Maine Event – IDEXX at The Roux Institute
+76,87,NA,company_0195,Guest,No,Yes,15,15,Paid by cc,0,15,0,0,0,6/12/2024 8:44,June 2024 PMI Maine Event – IDEXX at The Roux Institute
+77,88,NA,NA,Guest,No,No,15,15,Mixed or other,0,0,0,0,15,6/12/2024 10:29,June 2024 PMI Maine Event – IDEXX at The Roux Institute
+78,89,NA,company_0376,Guest,No,Yes,15,15,Mixed or other,0,0,0,0,15,6/12/2024 11:08,June 2024 PMI Maine Event – IDEXX at The Roux Institute
+79,91,NA,company_0127,Guest,No,Yes,15,15,Mixed or other,0,0,0,0,15,6/12/2024 12:19,June 2024 PMI Maine Event – IDEXX at The Roux Institute
+80,93,NA,NA,Guest,No,No,15,15,Mixed or other,0,0,0,0,15,6/12/2024 12:26,June 2024 PMI Maine Event – IDEXX at The Roux Institute
+81,92,member_0464,company_0313,Member,No,No,5,5,Paid by cc,0,5,0,0,0,6/12/2024 12:26,June 2024 PMI Maine Event – IDEXX at The Roux Institute
+82,94,NA,company_0127,Guest,No,Yes,15,15,Mixed or other,0,0,0,0,15,6/12/2024 12:32,June 2024 PMI Maine Event – IDEXX at The Roux Institute
+83,95,NA,company_0377,Guest,No,Yes,15,15,Mixed or other,0,0,0,0,15,6/12/2024 13:46,June 2024 PMI Maine Event – IDEXX at The Roux Institute
+84,96,NA,company_0378,Guest,No,No,15,15,Paid by cc,0,15,0,0,0,6/12/2024 14:14,June 2024 PMI Maine Event – IDEXX at The Roux Institute
+85,97,NA,company_0379,Guest,No,No,15,15,Mixed or other,0,0,0,0,15,6/12/2024 15:11,June 2024 PMI Maine Event – IDEXX at The Roux Institute
+86,98,member_0190,company_0137,Member,No,Yes,5,5,Paid by cc,0,5,0,0,0,6/12/2024 17:01,June 2024 PMI Maine Event – IDEXX at The Roux Institute
+87,99,member_0162,company_0122,Member,No,Yes,5,5,Paid by cc,0,5,0,0,0,6/12/2024 17:01,June 2024 PMI Maine Event – IDEXX at The Roux Institute
+88,100,NA,company_0211,Guest,No,No,15,15,Mixed or other,0,0,0,0,15,6/12/2024 22:39,June 2024 PMI Maine Event – IDEXX at The Roux Institute
+89,101,NA,NA,Guest,No,No,15,15,Mixed or other,0,0,0,0,15,6/13/2024 1:23,June 2024 PMI Maine Event – IDEXX at The Roux Institute
+90,102,member_0480,company_0323,Member,No,No,5,5,Paid by cc,0,5,0,0,0,6/13/2024 7:08,June 2024 PMI Maine Event – IDEXX at The Roux Institute
+91,103,NA,company_0380,Guest,No,No,15,15,Mixed or other,0,0,0,0,15,6/13/2024 7:48,June 2024 PMI Maine Event – IDEXX at The Roux Institute
+92,104,NA,company_0211,Guest,No,Yes,15,15,Paid by cc,0,15,0,0,0,6/13/2024 11:59,June 2024 PMI Maine Event – IDEXX at The Roux Institute
+93,105,NA,company_0381,Guest,No,Yes,15,15,Mixed or other,0,0,0,0,15,6/13/2024 15:57,June 2024 PMI Maine Event – IDEXX at The Roux Institute
+94,106,member_0302,company_0211,Member,No,Yes,5,5,Complimentary,0,0,0,0,0,6/17/2024 20:25,June 2024 PMI Maine Event – IDEXX at The Roux Institute
+95,107,member_0277,N/A,Member,No,Yes,5,5,Mixed or other,0,0,0,0,5,6/18/2024 7:05,June 2024 PMI Maine Event – IDEXX at The Roux Institute
+96,108,member_0162,company_0122,Member,No,No,5,5,Paid by cc,0,5,0,0,0,6/19/2024 8:21,September 2024 Event - Caterpillar Prototype Battery Electric 793 Large Mining Truck Project; PMI Project of the Year Award
+97,109,member_0088,company_0074,Member,No,No,5,5,Paid by cc,0,5,0,0,0,6/26/2024 16:37,September 2024 Event - Caterpillar Prototype Battery Electric 793 Large Mining Truck Project; PMI Project of the Year Award
+98,111,member_0001,company_0001,Member,No,No,5,5,Paid by cc,0,5,0,0,0,7/15/2024 8:09,September 2024 Event - Caterpillar Prototype Battery Electric 793 Large Mining Truck Project; PMI Project of the Year Award
+99,112,member_0486,company_0325,Member,No,Yes,5,5,Paid by cc,0,5,0,0,0,7/17/2024 19:33,September 2024 Event - Caterpillar Prototype Battery Electric 793 Large Mining Truck Project; PMI Project of the Year Award
+100,113,member_0293,company_0032,Member,No,Yes,100,100,Paid by cc,0,100,0,0,0,8/14/2024 5:53,PMI Maine 2024 Professional Development Day
+101,114,member_0530,company_0009,Member,No,Yes,100,100,Paid by cc,0,100,0,0,0,8/14/2024 8:15,PMI Maine 2024 Professional Development Day
+102,115,member_0001,company_0001,Member,No,Yes,100,100,Paid by cc,0,100,0,0,0,8/14/2024 8:18,PMI Maine 2024 Professional Development Day
+103,116,member_0113,company_0088,Member,No,Yes,100,100,Paid by cc,0,100,0,0,0,8/15/2024 7:09,PMI Maine 2024 Professional Development Day
+104,117,member_0383,company_0014,Member,No,Yes,100,100,Paid by cc,0,100,0,0,0,8/16/2024 9:09,PMI Maine 2024 Professional Development Day
+105,118,member_0250,company_0180,Member,No,Yes,100,100,Paid by cc,0,100,0,0,0,8/16/2024 8:25,PMI Maine 2024 Professional Development Day
+106,119,member_0075,company_0063,Member,No,Yes,100,100,Paid by cc,0,100,0,0,0,8/18/2024 22:21,PMI Maine 2024 Professional Development Day
+107,120,member_0107,company_0009,Member,No,Yes,100,100,Paid by cc,0,100,0,0,0,8/21/2024 13:15,PMI Maine 2024 Professional Development Day
+108,121,member_0015,company_0014,Member,No,Yes,100,100,Paid by cc,0,100,0,0,0,8/22/2024 17:37,PMI Maine 2024 Professional Development Day
+109,122,member_0321,company_0025,Member,No,Yes,100,100,Paid by cc,0,100,0,0,0,8/28/2024 6:51,PMI Maine 2024 Professional Development Day
+110,123,NA,company_0138,Guest,No,Yes,125,125,Paid by cc,0,125,0,0,0,8/28/2024 7:49,PMI Maine 2024 Professional Development Day
+111,124,member_0434,company_0289,Member,No,Yes,100,100,Paid by cc,0,100,0,0,0,8/28/2024 8:10,PMI Maine 2024 Professional Development Day
+112,125,member_0261,company_0188,Member,No,Yes,100,100,Paid by cc,0,100,0,0,0,8/28/2024 11:02,PMI Maine 2024 Professional Development Day
+113,126,member_0028,company_0025,Member,No,Yes,100,100,Paid by cc,0,100,0,0,0,8/29/2024 9:07,PMI Maine 2024 Professional Development Day
+114,127,member_0522,company_0351,Member,No,No,5,5,Paid by cc,0,5,0,0,0,8/29/2024 9:52,September 2024 Event - Caterpillar Prototype Battery Electric 793 Large Mining Truck Project; PMI Project of the Year Award
+115,129,member_0230,company_0167,Member,No,Yes,100,100,Paid by cc,0,100,0,0,0,8/29/2024 13:39,PMI Maine 2024 Professional Development Day
+116,130,member_0372,company_0124,Member,No,Yes,100,100,Paid by cc,0,100,0,0,0,8/30/2024 7:55,PMI Maine 2024 Professional Development Day
+117,131,member_0317,company_0219,Member,No,No,5,5,Paid by cc,0,5,0,0,0,9/3/2024 7:01,September 2024 Event - Caterpillar Prototype Battery Electric 793 Large Mining Truck Project; PMI Project of the Year Award
+118,132,member_0380,company_0258,Member,No,Yes,5,5,Paid by cc,0,5,0,0,0,9/3/2024 13:45,September 2024 Event - Caterpillar Prototype Battery Electric 793 Large Mining Truck Project; PMI Project of the Year Award
+119,133,member_0199,company_0143,Member,No,Yes,100,100,Paid by cc,0,100,0,0,0,9/4/2024 7:11,PMI Maine 2024 Professional Development Day
+120,134,member_0410,N/A,Member,No,Yes,100,100,Paid by cc,0,100,0,0,0,9/4/2024 8:14,PMI Maine 2024 Professional Development Day
+121,135,member_0267,company_0192,Member,No,Yes,100,100,Paid by cc,0,100,0,0,0,9/4/2024 9:05,PMI Maine 2024 Professional Development Day
+122,136,member_0552,company_0138,Member,No,Yes,100,100,Paid by cc,0,100,0,0,0,9/4/2024 10:08,PMI Maine 2024 Professional Development Day
+123,137,member_0552,company_0138,Member,No,No,5,5,Paid by cc,0,5,0,0,0,9/4/2024 10:28,September 2024 Event - Caterpillar Prototype Battery Electric 793 Large Mining Truck Project; PMI Project of the Year Award
+124,138,member_0079,company_0067,Member,No,Yes,100,100,Paid by cc,0,100,0,0,0,9/4/2024 10:48,PMI Maine 2024 Professional Development Day
+125,139,member_0499,company_0036,Member,No,Yes,100,100,Paid by cc,0,100,0,0,0,9/4/2024 11:49,PMI Maine 2024 Professional Development Day
+126,140,member_0098,company_0044,Member,No,Yes,85,85,Paid by cc,0,85,0,0,0,9/4/2024 12:13,PMI Maine 2024 Professional Development Day
+127,141,member_0442,company_0296,Member,No,Yes,5,5,Paid by cc,0,5,0,0,0,9/4/2024 16:43,September 2024 Event - Caterpillar Prototype Battery Electric 793 Large Mining Truck Project; PMI Project of the Year Award
+128,142,member_0293,company_0032,Member,No,Yes,5,5,Paid by cc,0,5,0,0,0,9/4/2024 16:56,September 2024 Event - Caterpillar Prototype Battery Electric 793 Large Mining Truck Project; PMI Project of the Year Award
+129,143,member_0271,company_0196,Member,No,No,5,5,Paid by cc,0,5,0,0,0,9/5/2024 7:14,September 2024 Event - Caterpillar Prototype Battery Electric 793 Large Mining Truck Project; PMI Project of the Year Award
+130,144,NA,company_0138,Guest,No,Yes,125,125,Paid by cc,0,125,0,0,0,9/5/2024 7:53,PMI Maine 2024 Professional Development Day
+131,145,member_0406,N/A,Member,No,Yes,100,100,Paid by cc,0,100,0,0,0,9/5/2024 12:35,PMI Maine 2024 Professional Development Day
+132,146,member_0370,company_0252,Member,No,Yes,5,5,Paid by cc,0,5,0,0,0,9/5/2024 14:41,September 2024 Event - Caterpillar Prototype Battery Electric 793 Large Mining Truck Project; PMI Project of the Year Award
+133,147,NA,company_0036,Guest,No,Yes,125,125,Paid by cc,0,125,0,0,0,9/5/2024 14:41,PMI Maine 2024 Professional Development Day
+134,148,member_0064,company_0055,Member,No,No,5,5,Paid by cc,0,5,0,0,0,9/5/2024 15:30,September 2024 Event - Caterpillar Prototype Battery Electric 793 Large Mining Truck Project; PMI Project of the Year Award
+135,149,member_0169,company_0127,Member,No,No,5,5,Paid by cc,0,5,0,0,0,9/6/2024 13:06,September 2024 Event - Caterpillar Prototype Battery Electric 793 Large Mining Truck Project; PMI Project of the Year Award
+136,150,member_0551,company_0366,Member,No,No,5,5,Paid by cc,0,5,0,0,0,9/6/2024 23:34,September 2024 Event - Caterpillar Prototype Battery Electric 793 Large Mining Truck Project; PMI Project of the Year Award
+137,151,member_0274,N/A,Member,No,Yes,100,100,Paid by cc,0,100,0,0,0,9/9/2024 7:33,PMI Maine 2024 Professional Development Day
+138,152,member_0261,company_0188,Member,No,Yes,5,5,Paid by cc,0,5,0,0,0,9/9/2024 10:13,September 2024 Event - Caterpillar Prototype Battery Electric 793 Large Mining Truck Project; PMI Project of the Year Award
+139,153,member_0421,company_0271,Member,No,Yes,100,100,Paid by cc,0,100,0,0,0,9/9/2024 14:45,PMI Maine 2024 Professional Development Day
+140,154,member_0317,company_0219,Member,No,Yes,100,100,Paid by cc,0,100,0,0,0,9/9/2024 17:37,PMI Maine 2024 Professional Development Day
+141,155,member_0302,company_0211,Member,No,No,5,5,Paid by cc,0,5,0,0,0,9/10/2024 17:16,September 2024 Event - Caterpillar Prototype Battery Electric 793 Large Mining Truck Project; PMI Project of the Year Award
+142,156,member_0226,company_0163,Member,No,No,5,5,Paid by cc,0,5,0,0,0,9/10/2024 19:28,September 2024 Event - Caterpillar Prototype Battery Electric 793 Large Mining Truck Project; PMI Project of the Year Award
+143,157,member_0013,company_0012,Member,No,Yes,100,100,Paid by cc,0,100,0,0,0,9/11/2024 6:15,PMI Maine 2024 Professional Development Day
+144,158,member_0183,N/A,Member,No,Yes,100,100,Paid by cc,0,100,0,0,0,9/12/2024 10:32,PMI Maine 2024 Professional Development Day
+145,159,member_0445,company_0299,Member,No,Yes,100,100,Paid by cc,0,100,0,0,0,9/12/2024 11:52,PMI Maine 2024 Professional Development Day
+146,160,member_0464,company_0313,Member,No,Yes,5,5,Paid by cc,0,5,0,0,0,9/12/2024 12:47,September 2024 Event - Caterpillar Prototype Battery Electric 793 Large Mining Truck Project; PMI Project of the Year Award
+147,162,member_0124,company_0052,Member,No,Yes,100,100,Paid by cc,0,100,0,0,0,9/13/2024 9:14,PMI Maine 2024 Professional Development Day
+148,163,member_0197,company_0142,Member,No,Yes,100,100,Paid by cc,0,100,0,0,0,9/13/2024 11:00,PMI Maine 2024 Professional Development Day
+149,164,member_0353,company_0010,Member,No,No,5,5,Paid by cc,0,5,0,0,0,9/13/2024 11:24,September 2024 Event - Caterpillar Prototype Battery Electric 793 Large Mining Truck Project; PMI Project of the Year Award
+150,165,member_0455,company_0305,Member,No,Yes,5,5,Paid by cc,0,5,0,0,0,9/16/2024 7:34,September 2024 Event - Caterpillar Prototype Battery Electric 793 Large Mining Truck Project; PMI Project of the Year Award
+151,166,member_0455,company_0305,Member,No,Yes,100,100,Paid by cc,0,100,0,0,0,9/16/2024 7:52,PMI Maine 2024 Professional Development Day
+152,167,member_0107,company_0009,Member,No,Yes,5,5,Paid by cc,0,5,0,0,0,9/16/2024 19:45,September 2024 Event - Caterpillar Prototype Battery Electric 793 Large Mining Truck Project; PMI Project of the Year Award
+153,168,member_0458,company_0308,Member,No,Yes,100,100,Paid by cc,0,100,0,0,0,9/18/2024 7:08,PMI Maine 2024 Professional Development Day
+154,169,member_0177,company_0010,Member,No,Yes,100,100,Paid by cc,0,100,0,0,0,9/18/2024 7:37,PMI Maine 2024 Professional Development Day
+155,170,member_0403,company_0273,Member,No,Yes,100,100,Paid by cc,0,100,0,0,0,9/18/2024 8:41,PMI Maine 2024 Professional Development Day
+156,171,member_0302,company_0211,Member,No,Yes,100,100,Paid by cc,0,100,0,0,0,9/18/2024 11:02,PMI Maine 2024 Professional Development Day
+157,172,member_0128,N/A,Member,No,Yes,100,100,Paid by cc,0,100,0,0,0,9/18/2024 14:07,PMI Maine 2024 Professional Development Day
+158,173,member_0428,company_0284,Member,No,Yes,100,100,Paid by cc,0,100,0,0,0,9/18/2024 15:00,PMI Maine 2024 Professional Development Day
+159,174,member_0424,company_0281,Member,No,Yes,100,100,Paid by cc,0,100,0,0,0,9/18/2024 15:17,PMI Maine 2024 Professional Development Day
+160,175,NA,company_0205,Guest,No,Yes,125,250,Paid by cc,0,250,0,0,0,9/18/2024 16:22,PMI Maine 2024 Professional Development Day
+161,175,NA,company_0205,Guest,No,Yes,125,250,Paid by cc,0,250,0,0,0,9/18/2024 16:22,PMI Maine 2024 Professional Development Day
+162,176,member_0034,N/A,Member,No,Yes,100,100,Paid by cc,0,100,0,0,0,9/19/2024 18:53,PMI Maine 2024 Professional Development Day
+163,177,member_0335,company_0229,Member,No,Yes,100,100,Paid by cc,0,100,0,0,0,9/20/2024 10:53,PMI Maine 2024 Professional Development Day
+164,178,member_0507,company_0340,Member,No,Yes,100,100,Paid by cc,0,100,0,0,0,9/22/2024 15:52,PMI Maine 2024 Professional Development Day
+165,179,member_0442,company_0296,Member,No,Yes,100,100,Paid by cc,0,100,0,0,0,9/23/2024 6:46,PMI Maine 2024 Professional Development Day
+166,180,member_0233,company_0169,Member,No,Yes,100,100,Paid by cc,0,100,0,0,0,9/23/2024 10:27,PMI Maine 2024 Professional Development Day
+167,182,member_0347,company_0237,Member,No,Yes,100,100,Paid by cc,0,100,0,0,0,9/24/2024 7:33,PMI Maine 2024 Professional Development Day
+168,183,member_0092,company_0014,Member,No,Yes,100,100,Paid by cc,0,100,0,0,0,9/25/2024 8:07,PMI Maine 2024 Professional Development Day
+169,184,member_0169,company_0127,Member,No,Yes,100,100,Paid by cc,0,100,0,0,0,9/25/2024 9:45,PMI Maine 2024 Professional Development Day
+170,185,member_0395,company_0267,Member,No,Yes,100,100,Paid by cc,0,100,0,0,0,9/25/2024 12:31,PMI Maine 2024 Professional Development Day
+171,186,member_0072,company_0010,Member,No,Yes,100,100,Paid by cc,0,100,0,0,0,9/26/2024 11:19,PMI Maine 2024 Professional Development Day
+172,187,member_0465,company_0314,Member,No,Yes,100,100,Paid by cc,0,100,0,0,0,9/27/2024 13:09,PMI Maine 2024 Professional Development Day
+173,188,member_0388,company_0262,Member,No,Yes,100,100,Paid by cc,0,100,0,0,0,9/30/2024 7:57,PMI Maine 2024 Professional Development Day
+174,189,NA,company_0117,Member,No,Yes,100,100,Paid by cc,0,100,0,0,0,9/30/2024 8:06,PMI Maine 2024 Professional Development Day
+175,190,member_0003,company_0003,Member,No,Yes,100,100,Paid by cc,0,100,0,0,0,9/30/2024 9:07,PMI Maine 2024 Professional Development Day
+176,191,member_0277,N/A,Member,No,Yes,100,100,Paid by cc,0,100,0,0,0,9/30/2024 11:00,PMI Maine 2024 Professional Development Day
+177,192,member_0126,company_0094,Member,No,Yes,100,100,Paid by cc,0,100,0,0,0,10/1/2024 10:45,PMI Maine 2024 Professional Development Day
+178,193,member_0373,company_0022,Member,No,Yes,100,100,Paid by cc,0,100,0,0,0,10/2/2024 7:33,PMI Maine 2024 Professional Development Day
+179,194,member_0102,company_0044,Member,No,Yes,100,100,Paid by cc,0,100,0,0,0,10/2/2024 13:00,PMI Maine 2024 Professional Development Day
+180,195,member_0362,company_0247,Member,No,Yes,100,100,Paid by cc,0,100,0,0,0,10/3/2024 5:24,PMI Maine 2024 Professional Development Day
+181,196,member_0480,company_0323,Member,No,Yes,100,100,Paid by cc,0,100,0,0,0,10/4/2024 9:09,PMI Maine 2024 Professional Development Day
+182,197,member_0522,company_0351,Member,No,Yes,100,100,Paid by cc,0,100,0,0,0,10/4/2024 9:27,PMI Maine 2024 Professional Development Day
+183,198,member_0202,company_0145,Member,No,Yes,100,100,Paid by cc,0,100,0,0,0,10/4/2024 11:29,PMI Maine 2024 Professional Development Day
+184,199,member_0051,company_0043,Member,No,Yes,100,100,Paid by cc,0,100,0,0,0,10/4/2024 12:31,PMI Maine 2024 Professional Development Day
+185,200,member_0549,company_0365,Member,No,Yes,100,100,Paid by cc,0,100,0,0,0,10/4/2024 14:11,PMI Maine 2024 Professional Development Day
+186,201,member_0527,company_0009,Member,No,Yes,100,100,Paid by cc,0,100,0,0,0,10/4/2024 19:31,PMI Maine 2024 Professional Development Day

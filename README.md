@@ -1,93 +1,104 @@
-# You Are a World-Class Techie
+# PMI Maine Membership & Event Analytics
 
-> A polished, production-minded repository starter for work that deserves to be taken seriously the second someone lands on it.
+![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
+![Analytics](https://img.shields.io/badge/Analytics-Portfolio_Project-0f766e?style=for-the-badge)
+![Visualization](https://img.shields.io/badge/Visualization-ggplot2-f59e0b?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-Public_Safe-success?style=for-the-badge)
 
-![Repository status](https://img.shields.io/badge/status-ready_to_build-16a34a)
-![Docs](https://img.shields.io/badge/docs-curated-2563eb)
-![Maintained](https://img.shields.io/badge/maintained-yes-f59e0b)
-![License](https://img.shields.io/badge/license-MIT-111827)
+An R-based analytics project exploring PMI Maine membership growth, event engagement, company participation, attendee behavior, and event fee patterns.
 
-## Why This Exists
+## Executive Snapshot
 
-Most repositories look like someone pushed files and hoped for the best. This one is built to feel intentional: clear structure, beautiful documentation, contributor flow, automation hooks, and enough polish to make reviewers, collaborators, and future-you trust the work before reading a line of code.
+This project turns chapter membership and event registration data into decision-ready insights. The analysis looks at where membership is growing, which organizations are most represented, how members and guests engage with events, and which events attract the strongest participation.
 
-Use this repo as the launchpad for an app, product, portfolio build, experiment, open-source project, or client-ready technical artifact.
+The repository is built as a public portfolio project: clean structure, reproducible R code, anonymized sample data, visual outputs, and a presentation-ready deliverable.
 
-## First Impression
+## Business Questions
+
+- How has membership enrollment changed over time?
+- Which organizations have the strongest member representation?
+- What is the mix of member vs guest event attendance?
+- Which events generate the highest attendance?
+- How do event fees vary across attendee types?
+- What geographic participation patterns appear in attendance data?
+
+## Key Visuals
+
+### Membership Growth
+
+![Membership growth over time](outputs/growth-membership.png)
+
+### Company Representation
+
+![Members by company](outputs/members-by-company.png)
+
+### Member vs Guest Attendance
+
+![Member vs guest attendance](outputs/member-vs-guest-attendance.png)
+
+### Top Events
+
+![Top events by attendance](outputs/top-events.png)
+
+## Tools Used
+
+- R
+- tidyverse
+- lubridate
+- janitor
+- ggplot2
+- DT
+- RStudio
+
+## Repository Structure
 
 ```text
 .
-├── .github/              # Issue templates, PR template, and CI workflow
-├── docs/                 # Architecture, roadmap, and project decisions
-├── scripts/              # Local automation helpers
-├── README.md             # The front door
-├── CONTRIBUTING.md       # How people collaborate here
-├── SECURITY.md           # How security issues are handled
-├── CHANGELOG.md          # History with taste and discipline
-└── Makefile              # One-command project routines
+├── data/                    # Public-safe anonymized sample data
+├── docs/                    # Project summary, methodology, and roadmap
+├── outputs/                 # Exported charts and visual artifacts
+├── presentation/            # Final presentation deliverable
+├── scripts/                 # Utility scripts and repo health checks
+├── src/                     # Reproducible R analysis code
+├── README.md                # Project front door
+└── Makefile                 # Local quality routines
 ```
 
-## What Makes It Pro
+## How To Run
 
-- **Strong README:** explains the project, structure, workflow, and standards without making people hunt.
-- **Contributor-ready:** includes issue templates, pull request guidance, and collaboration rules.
-- **Automation-first:** ships with a repo health check and GitHub Actions workflow.
-- **Documentation culture:** captures architecture, roadmap, and decisions early.
-- **Polished defaults:** includes `.editorconfig`, `.gitattributes`, `.gitignore`, license, code of conduct, and security policy.
+Install the required R packages:
 
-## Quick Start
+```r
+install.packages(c("tidyverse", "lubridate", "janitor", "DT"))
+```
 
-Run the local quality check:
+Run the analysis from the repository root:
+
+```r
+source("src/pmi_maine_analysis.R")
+```
+
+Run the repository health check:
 
 ```bash
 make doctor
 ```
 
-Initialize your first commit:
+## Data Privacy
 
-```bash
-git add .
-git commit -m "Initialize polished repository foundation"
-```
+The original project used membership and event registration exports. Because this repository is public, the included CSV files are anonymized samples. Member IDs, company names, and zip/postal codes have been replaced with consistent synthetic identifiers while preserving analytical structure.
 
-Then create the GitHub repository and push:
+## Deliverables
 
-```bash
-git branch -M main
-git remote add origin git@github.com:YOUR_USERNAME/YOUR_REPO.git
-git push -u origin main
-```
+- Reproducible R analysis script: [src/pmi_maine_analysis.R](src/pmi_maine_analysis.R)
+- Public-safe sample datasets: [data/sample_roster.csv](data/sample_roster.csv), [data/sample_events.csv](data/sample_events.csv)
+- Visual outputs: [outputs/](outputs/)
+- Final presentation: [presentation/pmi-maine-membership-analytics.pptx](presentation/pmi-maine-membership-analytics.pptx)
+- Project methodology: [docs/methodology.md](docs/methodology.md)
 
-## Repository Workflow
+## Portfolio Value
 
-1. Open or pick an issue.
-2. Create a focused branch.
-3. Make the smallest impressive change that fully solves the problem.
-4. Run `make doctor`.
-5. Open a pull request using the template.
-6. Merge only when the work is clear, tested, and documented.
-
-## Quality Bar
-
-This repo treats the basics like product surface area:
-
-- Clear naming.
-- Small commits.
-- Reproducible setup.
-- Useful docs.
-- No mystery folders.
-- No dead links.
-- No “I’ll clean this later” energy.
-
-## Customization Checklist
-
-Before publishing, update these placeholders:
-
-- Replace `YOUR_USERNAME/YOUR_REPO` in this README.
-- Add the real project name and description.
-- Update `LICENSE` with the correct copyright holder.
-- Add screenshots, architecture diagrams, demos, or product visuals.
-- Expand `docs/ARCHITECTURE.md` once implementation begins.
+This project demonstrates practical analytics skills across data cleaning, joining datasets, exploratory analysis, visual storytelling, privacy-aware publishing, and business-facing communication.
 
 ## License
 
