@@ -7,6 +7,12 @@
 
 An R-based analytics project exploring PMI Maine membership growth, event engagement, company participation, attendee behavior, and event fee patterns.
 
+## Live Dashboard
+
+View the executive case-study dashboard:
+
+[https://amy-way05.github.io/pmi-maine-membership-analytics/](https://amy-way05.github.io/pmi-maine-membership-analytics/)
+
 ## Executive Snapshot
 
 This project turns chapter membership and event registration data into decision-ready insights. The analysis looks at where membership is growing, which organizations are most represented, how members and guests engage with events, and which events attract the strongest participation.
