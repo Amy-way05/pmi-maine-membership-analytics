@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="108" height="32" viewBox="0 0 108 32" role="img" aria-label="R Analysis">
+  <rect width="108" height="32" rx="6" fill="#1f2937"/>
+  <rect x="1" y="1" width="106" height="30" rx="5" fill="#276DC3"/>
+  <text x="16" y="21" fill="#fff" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="700">R</text>
+  <text x="38" y="21" fill="#fff" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="700">Analysis</text>
+</svg>

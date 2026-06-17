@@ -1,9 +1,11 @@
 # PMI Maine Membership & Event Analytics
 
-![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
-![Analytics](https://img.shields.io/badge/Analytics-Portfolio_Project-0f766e?style=for-the-badge)
-![Visualization](https://img.shields.io/badge/Visualization-ggplot2-f59e0b?style=for-the-badge)
-![Status](https://img.shields.io/badge/Status-Public_Safe-success?style=for-the-badge)
+<p>
+  <img src="assets/badges/r.svg" alt="R Analysis">
+  <img src="assets/badges/analytics.svg" alt="Analytics Portfolio">
+  <img src="assets/badges/visualization.svg" alt="ggplot2 Visuals">
+  <img src="assets/badges/public-safe.svg" alt="Public Safe">
+</p>
 
 An R-based analytics project exploring PMI Maine membership growth, event engagement, company participation, attendee behavior, and event fee patterns.
 
@@ -30,21 +32,28 @@ The repository is built as a public portfolio project: clean structure, reproduc
 
 ## Key Visuals
 
-### Membership Growth
-
-![Membership growth over time](outputs/growth-membership.png)
-
-### Company Representation
-
-![Members by company](outputs/members-by-company.png)
-
-### Member vs Guest Attendance
-
-![Member vs guest attendance](outputs/member-vs-guest-attendance.png)
-
-### Top Events
-
-![Top events by attendance](outputs/top-events.png)
+<table>
+  <tr>
+    <td width="50%">
+      <strong>Membership Growth</strong><br>
+      <img src="outputs/growth-membership.png" alt="Membership growth over time" width="100%">
+    </td>
+    <td width="50%">
+      <strong>Company Representation</strong><br>
+      <img src="outputs/members-by-company.png" alt="Members by company" width="100%">
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <strong>Member vs Guest Attendance</strong><br>
+      <img src="outputs/member-vs-guest-attendance.png" alt="Member versus guest attendance" width="100%">
+    </td>
+    <td width="50%">
+      <strong>Top Events by Attendance</strong><br>
+      <img src="outputs/top-events.png" alt="Top events by attendance" width="100%">
+    </td>
+  </tr>
+</table>
 
 ## Tools Used
 

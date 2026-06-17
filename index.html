@@ -222,11 +222,12 @@
 
     .visual-card img {
       width: 100%;
-      aspect-ratio: 16 / 10;
+      height: clamp(280px, 34vw, 430px);
       object-fit: contain;
+      object-position: center;
       background: white;
       display: block;
-      padding: 12px;
+      padding: 18px;
     }
 
     .visual-card figcaption {
@@ -277,6 +278,7 @@
 
       .hero { min-height: 86vh; }
       .bar-row { grid-template-columns: 1fr; }
+      .visual-card img { height: auto; min-height: 260px; }
     }
   </style>
 </head>
